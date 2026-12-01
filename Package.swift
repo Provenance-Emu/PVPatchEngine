@@ -82,7 +82,9 @@ let package = Package(
         .tvOS(.v17),
         .macOS(.v14),
         // Its own slice in the released XCFramework: a Catalyst app cannot link the macOS one.
-        .macCatalyst(.v17)
+        .macCatalyst(.v17),
+        .visionOS(.v1),
+        .watchOS(.v10)
     ],
     // Product names are the same in both modes, so consumers never change.
     products: buildFromSource ? [
